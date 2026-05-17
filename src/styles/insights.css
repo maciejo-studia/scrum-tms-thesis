@@ -1,0 +1,47 @@
+/* Insights Page Styles */
+
+.chart-wrapper {
+  width: 100%;
+  height: 350px;
+  max-width: 100%;
+  overflow: hidden;
+}
+
+.card-body {
+  position: relative;
+  overflow: hidden;
+  flex: 1 1 auto;
+}
+
+.card.h-100 {
+  height: 100% !important;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Chart container styles to prevent overflow */
+.burndown-chart-container,
+.cumulative-flow-chart-container,
+.velocity-chart-container {
+  width: 100%;
+  max-width: 100%;
+  overflow: hidden;
+}
+
+/* Make sure the ApexCharts components don't overflow */
+.apexcharts-canvas {
+  max-width: 100% !important;
+}
+
+/* Responsive adjustments */
+@media (max-width: 992px) {
+  .chart-wrapper {
+    height: 300px;
+  }
+}
+
+@media (max-width: 576px) {
+  .chart-wrapper {
+    height: 250px;
+  }
+}
